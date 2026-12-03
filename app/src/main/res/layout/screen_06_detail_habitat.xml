@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@drawable/bg_nature">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:padding="20dp" android:minHeight="480dp">
+<TextView android:id="@+id/txt_hab_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:padding="12dp" android:background="@drawable/panel_title" android:textStyle="bold" android:text="Habitat" android:textColor="#FFFFFF" android:textSize="28sp"/>
+<ImageView android:id="@+id/img_hab" android:layout_width="180dp" android:layout_height="180dp" android:layout_marginTop="8dp" android:adjustViewBounds="true" android:scaleType="fitCenter" android:src="@drawable/animal_lion"/>
+<TextView android:id="@+id/txt_hab_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:padding="8dp" android:background="@drawable/panel_beige" android:text="Description" android:textColor="#4A2E0E" android:textSize="20sp"/>
+<TextView android:id="@+id/txt_hab_animals" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:padding="8dp" android:background="@drawable/panel_beige" android:text="Animaux" android:textColor="#4A2E0E" android:textSize="18sp"/>
+<Button android:id="@+id/btn_back" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="@drawable/btn_blue" android:text="Retour" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:padding="12dp"/>
+</LinearLayout>
+</ScrollView>

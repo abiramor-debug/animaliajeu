@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@drawable/bg_nature">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:padding="20dp" android:minHeight="480dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:padding="12dp" android:background="@drawable/panel_title" android:textStyle="bold" android:text="Paramètres" android:textColor="#FFFFFF" android:textSize="28sp"/>
+<Switch android:id="@+id/tgl_music" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/panel_beige" android:padding="16dp" android:checked="true" android:text="Musique" android:textColor="#4A2E0E" android:textSize="20sp" android:textStyle="bold"/>
+<Switch android:id="@+id/tgl_sound" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/panel_beige" android:padding="16dp" android:checked="true" android:text="Sons" android:textColor="#4A2E0E" android:textSize="20sp" android:textStyle="bold"/>
+<TextView android:id="@+id/txt_language" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:padding="16dp" android:background="@drawable/panel_beige" android:textStyle="bold" android:text="Langue : Français" android:textColor="#4A2E0E" android:textSize="20sp"/>
+<Button android:id="@+id/btn_back" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="@drawable/btn_blue" android:text="Retour" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:padding="12dp"/>
+</LinearLayout>
+</ScrollView>
